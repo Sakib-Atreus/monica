@@ -1,0 +1,27 @@
+node_modules/
+dist/
+.next/
+.turbo/
+coverage/
+*.tsbuildinfo
+
+# Compiled output must never sit beside its source. A misconfigured tsc run
+# once emitted .js/.d.ts files into src/ and test/; this keeps them out of git.
+apps/api/src/**/*.js
+apps/api/src/**/*.d.ts
+apps/api/test/**/*.js
+apps/api/test/**/*.d.ts
+
+.env
+.env.local
+
+# Uploaded CSV files are user data and never belong in git.
+#
+# These patterns are anchored with a leading slash on purpose. An unanchored
+# `storage/` matches *any* directory of that name at any depth, which silently
+# excluded apps/api/src/imports/storage/ — a source directory — from the repo.
+/storage/
+/apps/api/storage/
+
+*.log
+.DS_Store
