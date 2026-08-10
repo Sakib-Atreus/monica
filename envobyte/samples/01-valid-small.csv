@@ -1,0 +1,11 @@
+first_name,last_name,email,phone,job_position,gender,birthdate
+Ada,Lovelace,ada@example.test,+15550101,Mathematician,female,1815-12-10
+Alan,Turing,alan@example.test,+15550102,Cryptanalyst,male,1912-06-23
+Grace,Hopper,grace@example.test,+15550103,Rear Admiral,female,1906-12-09
+Katherine,Johnson,katherine@example.test,+15550104,Physicist,female,1918-08-26
+Edsger,Dijkstra,edsger@example.test,+15550105,Computer Scientist,male,1930-05-11
+Barbara,Liskov,barbara@example.test,+15550106,Professor,female,1939-11-07
+Donald,Knuth,donald@example.test,+15550107,Professor,male,1938-01-10
+Margaret,Hamilton,margaret@example.test,+15550108,Engineer,female,1936-08-17
+Tim,Berners-Lee,tim@example.test,+15550109,Inventor,male,1955-06-08
+Radia,Perlman,radia@example.test,+15550110,Network Engineer,female,1951-12-18

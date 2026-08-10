@@ -1,0 +1,2 @@
+This is deliberately not a CSV file.
+Uploading it should return HTTP 422.
