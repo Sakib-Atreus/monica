@@ -1,3 +1,15 @@
+> ### 📌 Envobyte assignment submission
+>
+> This fork contains the **Background Contact Import System** assignment on branch `envobyte-assignment`.
+>
+> - **Start here → [`ENVOBYTE.md`](./ENVOBYTE.md)** — setup, test instructions, implementation approach, retry-safety reasoning and answers to the technical questions.
+> - **Existing-flow analysis → [`ENVOBYTE-ANALYSIS.md`](./ENVOBYTE-ANALYSIS.md)** — how Monica's current vCard/CardDAV import works, written before any code.
+> - **Implementation → [`envobyte/`](./envobyte)** — NestJS + Next.js monorepo. Note the stack deviation explained in section 0 of `ENVOBYTE.md`.
+>
+> Everything below is Monica's original README. The upstream codebase is left untouched.
+
+---
+
 <p align="center">
 
 ![Monica’s Logo](https://user-images.githubusercontent.com/61099/242266547-63d98bd9-35f3-4dfe-92f4-a4a8dd75aa5c.png)
